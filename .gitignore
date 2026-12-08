@@ -1,0 +1,8 @@
+# Base de datos local (se crea con init_db.py)
+inventario.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
